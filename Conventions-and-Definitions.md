@@ -10,4 +10,4 @@ In IceShard we use a right-handed coordinate system.
 * The Z axis points outside (out of the screen to the viewer).
 [[IceShard Coordinate System|/images/coordinate_system.png]]
 
-![IceShard Coordinate System](/images/coordinate_system.png)
+![[IceShard Coordinate System|/images/coordinate_system.png]]
