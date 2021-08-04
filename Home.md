@@ -3,8 +3,8 @@
 Welcome in the IceShard Wiki.
 Here you can search and learn about the game engine or it's parts.
 
-The pages here will be updated during development, however, no strict schedule is there. 
-If you are searching for a topic that is not yet documented or is only partially described, please create a new issue with the `documentation` label and describe what you were looking for.
+The pages here will be updated during development; however, no strict schedule is there. 
+If you are searching for a topic that is not yet documented or is only partially described, please create a new [Wiki Update Request](https://github.com/iceshard-engine/engine/issues/new?assignees=&labels=documentation&template=wiki-update-request.md&title=%5BWiki%5D) and describe what you were looking for.
 
 ## Idea of an Engine
 
