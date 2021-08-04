@@ -1,5 +1,3 @@
-# Conventions
-
 This page will provide you with an understanding, what conventions the Engine is built around and how are some parts defined. This includes things like coordinate system handedness, matrix definition, etc...
 
 ## Coordinate system
