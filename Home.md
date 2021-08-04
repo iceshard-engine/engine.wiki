@@ -1,5 +1,16 @@
 # Introduction
+
+Welcome in the IceShard Wiki.
+Here you can search and learn about the game engine or it's parts.
+
+The pages here will be updated during development, however, no strict schedule is there. 
+If you are searching for a topic that is not yet documented or is only partially described, please create a new issue with the 'wiki' tag and describe what you were looking for.
+
 ## Idea of an Engine
+
+## Basic information
+* [Coordinate system and cameras](basic-coordinate-system).
+
 
 # Contributing
 ## Code style
