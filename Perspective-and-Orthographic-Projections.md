@@ -26,7 +26,7 @@ z' =
     z * plane_far / (plane_near - plane_far) +              // stored in column 2, row 2 (z axis, z component)
     w * (plane_near * plane_far) / (plane_near - plane_far) // stored in column 3, row 2 (w axis, z component)
 
-w' = -1.f   // stored in column 2, row 3 (z axis, w component)
+w' = z * -1.f   // stored in column 2, row 3 (z axis, w component)
 ```
 
 The current implementation in IceShard:
