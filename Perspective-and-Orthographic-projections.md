@@ -1,6 +1,6 @@
 Because this IceShard targets newer graphics API's, like Vulkan and DX11/DX12, the perspective and orthographic projections are prepared to handle these cases.
 
-We work in a right-handed coordinate system with column-major matrices. With that knowledge, let's look at the definitions.
+We work in a right-handed coordinate system with column-major matrices.
 The resulting NDC volume is defined by the following ranges:
 * For X: `-1 <= x' <= 1`
 * For Y: `-1 <= y' <= 1`
