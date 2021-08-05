@@ -11,7 +11,7 @@ The resulting NDC volume is defined by the following ranges:
 The below calculations represent the math that should be applied to components of a point `P` to get a projected point `P'`.
 The comments provide additional information, where the part of the equation should be stored in a matrix representation.
 
-Additionally, the `z` component is in general negative, this is achieved by subtracting the `far_plane` from `near_plane`.
+The `z` component results negative, this is achieved by subtracting the `far_plane` from `near_plane`.
 
 ```
 x' = 
@@ -46,6 +46,8 @@ result.v[3][2] = (near_plane * far_plane) / (near_plane - far_plane);
 
 The below calculations represent the math that should be applied to components of a point `P` to get a projected point `P'`.
 The comments provide additional information, where the part of the equation should be stored in a matrix representation.
+
+The `z` component results negative, this is achieved by subtracting the `far_plane` from `near_plane`.
 
 ```
 x' = 
