@@ -15,16 +15,16 @@ Additionally, the `z` component is in general negative, this is achieved by subt
 
 ```
 x' = 
-    x * 2 * plane_near / (right - left) + // stored in column 0, row 0 (x axis, x component)
+    x * 2 * near_plane / (right - left) + // stored in column 0, row 0 (x axis, x component)
     z * (right + left) / (right - left)   // stored in column 2, row 0 (z axis, x component)
 
 y' = 
-    y * 2 * plane_near / (top - bottom) + // stored in column 1, row 1 (y axis, y component)
+    y * 2 * near_plane / (top - bottom) + // stored in column 1, row 1 (y axis, y component)
     z * (top + bottom) / (top - bottom)   // stored in column 2, row 1 (z axis, y component)
 
 z' = 
-    z * plane_far / (plane_near - plane_far) +              // stored in column 2, row 2 (z axis, z component)
-    w * (plane_near * plane_far) / (plane_near - plane_far) // stored in column 3, row 2 (w axis, z component)
+    z * far_plane / (near_plane - far_plane) +              // stored in column 2, row 2 (z axis, z component)
+    w * (near_plane * far_plane) / (near_plane - far_plane) // stored in column 3, row 2 (w axis, z component)
 
 w' = z * -1.f   // stored in column 2, row 3 (z axis, w component)
 ```
@@ -33,13 +33,13 @@ The current implementation in IceShard:
 
 ```
 ice::math::mat<4, 4, f32> result{ };
-result.v[0][0] = 2.f * plane_near / (right - left);
-result.v[1][1] = 2.f * plane_near / (top - bottom);
+result.v[0][0] = 2.f * near_plane / (right - left);
+result.v[1][1] = 2.f * near_plane / (top - bottom);
 result.v[2][0] = (right + left) / (right - left);
 result.v[2][1] = (top + bottom) / (top - bottom);
-result.v[2][2] = plane_far / (plane_near - plane_far);
+result.v[2][2] = far_plane / (near_plane - far_plane);
 result.v[2][3] = -1.f;
-result.v[3][2] = (plane_near * plane_far) / (plane_near - plane_far);
+result.v[3][2] = (near_plane * far_plane) / (near_plane - far_plane);
 ```
 
 ## Orthographic projection
@@ -57,8 +57,8 @@ y' =
     w * -(top + bottom) / (top - bottom) // stored in column 3, row 1 (w axis, y component)
 
 z' = 
-    z * 1 / (plane_near - plane_far) +        // stored in column 2, row 2 (z axis, z component)
-    w * plane_near / (plane_near - plane_far) // stored in column 3, row 2 (w axis, z component)
+    z * 1 / (near_plane - far_plane) +        // stored in column 2, row 2 (z axis, z component)
+    w * near_plane / (near_plane - far_plane) // stored in column 3, row 2 (w axis, z component)
 
 w' = w     // stored in column 3, row 3 (w axis, w component)
 ```
@@ -69,9 +69,9 @@ The current implementation in IceShard:
 ice::math::mat<4, 4, f32> result{ };
 result.v[0][0] = 2.f / (right - left);
 result.v[1][1] = 2.f / (top - bottom);
-result.v[2][2] = 1.f / (plane_near - plane_far);
+result.v[2][2] = 1.f / (near_plane - far_plane);
 result.v[3][0] = -(right + left) / (right - left);
 result.v[3][1] = -(top + bottom) / (top - bottom);
-result.v[3][2] = plane_near / (plane_near - plane_far);
+result.v[3][2] = near_plane / (near_plane - far_plane);
 result.v[3][3] = 1.f;
 ```
