@@ -7,6 +7,7 @@ The pages here will be updated during development; however, no strict schedule i
 If you are searching for a topic that is not yet documented or is only partially described, please create a new [Wiki Update Request](https://github.com/iceshard-engine/engine/issues/new?assignees=&labels=documentation&template=wiki-update-request.md&title=%5BWiki%5D) and describe what you were looking for.
 
 ## Idea of an Engine
+* [Game Engine development](game-engine-development)
 
 ## Basic information
 * [Conventions and Definitions](Conventions-and-Definitions).
