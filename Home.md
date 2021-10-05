@@ -16,6 +16,8 @@ If you are searching for a topic that is not yet documented or is only partially
 
 # Contributing
 ## Code style
+* [IceShard code style (repository)](https://github.com/iceshard-engine/coding-style)
+
 ## Design approaches
 ## Review process
 ## Validation builds
