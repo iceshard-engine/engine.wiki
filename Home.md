@@ -19,6 +19,7 @@ If you are searching for a topic that is not yet documented or is only partially
 ## Design approaches
 ## Review process
 ## Validation builds
+* [GitHub actions setup](GitHub-Actions-setup)
 
 # Project spaces
 ## Core
