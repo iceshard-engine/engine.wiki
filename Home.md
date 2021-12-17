@@ -16,6 +16,7 @@ If you are searching for a topic that is not yet documented or is only partially
 
 
 # Contributing
+* [Milestones](Milestones)
 ## Code style
 * [IceShard code style (repository)](https://github.com/iceshard-engine/coding-style)
 
