@@ -48,7 +48,7 @@ After a milestone was delivered the project enters a chill phase, here every dev
 The duration is: [remaining time the last milestone iteration] + [a full additional iteration]
 During this phase, developers can also take part in defining the next milestone.
 
-# Quick Q&A
+# The 'WHY' for this approach.
 
 This milestone approach was defined after a few files without a clear definition what a milestone even is. 
 It tries to improve on work-life balance _(even for side projects)_ and still result in productive work that can be measured.
