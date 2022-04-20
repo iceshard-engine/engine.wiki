@@ -2,7 +2,7 @@
 
 A milestone is a set of **features**, **bug fixes**, **improvements** bundled together that track progress in a release like fashion.
 
-It has a duration of ~six~ **four** iterations in total, _(around 2 months)_. 
+It has a duration of four iterations in total, _(around 2 months)_. 
 After a milestone is finished it will have two additional iterations focused on preparing the release version of that milestone.
 
 ## Preparing a milestone
