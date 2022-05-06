@@ -9,7 +9,7 @@ You can have multiple worlds created at the same time and activate/deactivate th
 
 ## World Traits
 
-Each world object is a container for [world traits](World-Traits). Traits are **small**, system-like objects that match the world's lifetime. Each trait is allowed to allocate and process any data available from the current and previous [Engine Frame](Engine-Frame), and access entity data via [queries](ECS-Queries).
+Each world object is a container for [world traits](World-Traits). Traits are **small**, system-like objects that match the world's lifetime. Each trait is allowed to allocate and process any data available from the current and previous [Engine Frame](engine-frame), and access entity data via [ecs queries](ECS-Queries).
 
 ### Box2D trait example
 
