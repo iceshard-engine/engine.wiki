@@ -5,7 +5,7 @@ The resulting NDC volume is defined by the following ranges:
 * For X: `-1 <= x' <= 1`
 * For Y: `-1 <= y' <= 1`
 * For Z: `0 <= z' <= 1`
-$$\sqrt{3}$$
+
 ## Perspective projection
 
 The below calculations represent the math that should be applied to components of a point `P` to get a projected point `P'`.
