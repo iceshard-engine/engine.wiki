@@ -28,9 +28,11 @@ If you are searching for a topic that is not yet documented or is only partially
 # Project spaces
 ## Core
 * [Coroutine Tasks](Coroutine-Tasks)
-## Systems
-* [Resource System](Resource-System)
-* [Asset System](Asset-System)
+## Libraries (Systems)
+<!-- * Resources ([API](API-Reference-Resources), [Docs](Docs-Resources)) -->
+<!-- * Assets ([API](API-Reference-Assets), [Docs](Docs-Assets)) -->
+* Fonts (API, [Docs](Docs-Fonts))
+* UI (API, [Docs](Docs-UI))
 ## Platforms
 ## Engine
 * [Worlds](Worlds)
