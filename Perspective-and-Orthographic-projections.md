@@ -70,10 +70,10 @@ The current implementation in IceShard:
 ```
 ice::math::mat<4, 4, f32> result{ };
 result.v[0][0] = 2.f / (right - left);
-result.v[1][1] = 2.f / (top - bottom);
+result.v[1][1] = 2.f / (bottom - top);
 result.v[2][2] = 1.f / (near_plane - far_plane);
 result.v[3][0] = -(right + left) / (right - left);
-result.v[3][1] = -(top + bottom) / (top - bottom);
+result.v[3][1] = -(bottom + top) / (bottom - top);
 result.v[3][2] = near_plane / (near_plane - far_plane);
 result.v[3][3] = 1.f;
 ```
